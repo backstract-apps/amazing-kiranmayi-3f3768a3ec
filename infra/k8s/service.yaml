@@ -1,0 +1,12 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: amazing-kiranmayi-3f3768a3ec-srv
+spec:
+  selector:
+    app: amazing-kiranmayi-3f3768a3ec
+  ports:
+    - protocol: TCP
+      port: 80
+      targetPort: 7070
+  type: ClusterIP

@@ -1,0 +1,5 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: env-configmap-coll-8b8278c5c0b7459db6aaf6898fa07f92
+  namespace: default
